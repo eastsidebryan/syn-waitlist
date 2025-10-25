@@ -9,7 +9,7 @@ const router = express.Router();
 
 // ✅ Fixed origins (no trailing slash)
 const allowedOrigins = [
-  "https://synapse-waitlist.netlify.app",
+  "https://syn-waitlist.netlify.app",
   "https://synapseonchain.xyz"
 ];
 
